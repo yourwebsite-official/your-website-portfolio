@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Your Website designs and builds responsive websites for businesses, creators and growing brands. Explore six live website demonstrations.">
+<meta name="theme-color" content="#0b0b0b">
+<title>Your Website | Design. Develop. Deliver.</title>
+<style>
+:root{--bg:#0b0b0b;--panel:#151513;--panel2:#1b1a17;--gold:#c9a66b;--gold2:#ead3a5;--white:#f7f5ef;--muted:#aaa69e;--line:rgba(201,166,107,.23);--blue:#2458c6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:var(--bg);color:var(--white);font:16px/1.65 Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:fixed;z-index:10;inset:0 0 auto;background:#0b0b0beF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.12em;font-size:.95rem}
+.logo{width:42px;height:42px;background:#fff;border-radius:9px;display:grid;place-items:center;color:#2458c6;font-weight:900;font-size:1.2rem;letter-spacing:-.1em;box-shadow:0 0 0 1px #ffffff22}
+.brand small{display:block;font-size:.55rem;font-weight:400;letter-spacing:.2em;color:var(--muted)}
+.links{display:flex;gap:25px;font-size:.82rem;color:#ddd}
+.links a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border:1px solid var(--gold);color:var(--gold2);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;transition:.25s;cursor:pointer}
+.btn:hover{background:var(--gold);color:#111;transform:translateY(-2px)}
+.primary{background:var(--gold);color:#111}
+.toggle{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;font-size:1.1rem}
+.hero{min-height:91vh;padding:160px 0 90px;display:flex;align-items:center;background:radial-gradient(ellipse at 82% 32%,#c9a66b26,transparent 42%),linear-gradient(130deg,#171510,#090909)}
+.eyebrow,.kicker{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);margin-bottom:17px}
+h1{font-size:clamp(3.3rem,8vw,6.8rem);line-height:1.02;letter-spacing:-.06em;max-width:850px}
+h1 span{color:var(--gold2)}
+.hero p{max-width:620px;color:var(--muted);font-size:1.08rem;margin:25px 0 32px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}
+.note{margin-top:58px;color:#817c72;font-size:.7rem;letter-spacing:.1em}
+section{padding:96px 0}
+h2{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.1;letter-spacing:-.04em}
+.title{text-align:center;max-width:700px;margin:0 auto 48px}
+.title p,.about p,.service p,.project p,.step p,.contact p{color:var(--muted);margin-top:14px}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+.brand-panel{min-height:330px;display:grid;place-items:center;background:linear-gradient(145deg,#201e19,#10100f);border:1px solid var(--line);position:relative;overflow:hidden}
+.brand-panel:before,.brand-panel:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #c9a66b33;transform:rotate(45deg)}
+.brand-panel:after{width:155px;height:155px}
+.brand-panel .logo{width:100px;height:100px;border-radius:20px;font-size:3rem;z-index:1}
+.about p{margin:18px 0}
+.services{background:#141412}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service{background:var(--panel);padding:26px;border:1px solid #ffffff0d;transition:.3s}
+.service:hover{transform:translateY(-5px);border-color:var(--gold)}
+.num{font-size:.7rem;color:var(--gold);letter-spacing:.13em}
+.service h3{margin:14px 0 6px;font-size:1.15rem}
+.service p{font-size:.9rem}
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.project{border:1px solid var(--line);background:var(--panel);overflow:hidden;transition:.25s}
+.project:hover{transform:translateY(-5px);border-color:var(--gold)}
+.project-image{height:230px;position:relative;overflow:hidden;background:#222}
+.project-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.project:hover .project-image img{transform:scale(1.045)}
+.project-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0009,transparent 65%)}
+.project-image strong{position:absolute;z-index:1;left:22px;bottom:17px;font:normal clamp(1.8rem,4vw,2.7rem) Georgia,serif;text-shadow:0 2px 15px #000}
+.project-info{padding:23px}
+.project-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.tag{font-size:.64rem;color:var(--gold2);border:1px solid var(--line);padding:5px 8px;text-transform:uppercase;letter-spacing:.08em}
+.project-info h3{font-size:1.25rem;margin-top:13px}
+.project-info p{font-size:.9rem;color:var(--muted);margin:8px 0 19px}
+.project-info .btn{width:100%}
+.demo-note{text-align:center;color:var(--muted);font-size:.82rem;margin:26px auto 0;max-width:760px}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border-top:1px solid var(--gold);padding-top:17px}
+.step b{color:var(--gold2);font-size:.75rem}
+.step h3{margin:10px 0}
+.contact{text-align:center;background:linear-gradient(120deg,#1c1914,#10100f)}
+.contact p{max-width:590px;margin:16px auto 26px}
+footer{padding:26px 0;color:#858178;font-size:.76rem;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.show{opacity:1;transform:none}
+@keyframes enter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero .eyebrow,.hero h1,.hero p,.hero .actions{animation:enter .8s both}
+.hero h1{animation-delay:.1s}.hero p{animation-delay:.22s}.hero .actions{animation-delay:.34s}
+@media(max-width:780px){.links{display:none;position:absolute;top:78px;left:0;right:0;background:#111;padding:24px;flex-direction:column;text-align:center}.links.open{display:flex}.toggle{display:block}.nav>.btn{display:none}.about-grid{grid-template-columns:1fr;gap:35px}.service-grid{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){section{padding:72px 0}.service-grid,.work-grid{grid-template-columns:1fr}.brand-panel{min-height:245px}.hero p{font-size:1rem}.project-image{height:205px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">YW.</span><span>YOUR WEBSITE<small>DESIGN. DEVELOP. DELIVER.</small></span></a>
+<nav class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Start a project</a><button class="toggle" id="toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Web design & development</div>
+<h1>Your ideas.<br><span>Our websites.</span></h1>
+<p>We design and build modern, responsive websites that help businesses, creators and growing brands make a confident first impression online.</p>
+<div class="actions"><a class="btn primary" href="#work">Explore our work</a><a class="btn" href="#services">What we do</a></div>
+<div class="note">THOUGHTFUL DESIGN · RESPONSIVE BUILDS · CLEAR EXPERIENCES</div>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+<div class="brand-panel reveal"><span class="logo">YW.</span></div>
+<div class="about reveal"><div class="kicker">A little about us</div><h2>We turn ideas into online experiences.</h2>
+<p>Your Website is a growing web design and development brand focused on creating clean, useful and engaging websites.</p>
+<p>From a simple landing page to a complete online store, our goal is to make every website easy to use, pleasant to explore and ready for different screen sizes.</p>
+<a class="btn" href="#contact">Let's work together</a></div>
+</div></section>
+<section class="services" id="services"><div class="wrap">
+<div class="title reveal"><div class="kicker">What we can build</div><h2>Websites for your next idea.</h2><p>Choose the kind of website that fits your goals. We shape the design and features around your project.</p></div>
+<div class="service-grid">
+<article class="service reveal"><span class="num">01 / BUSINESS</span><h3>Business websites</h3><p>Professional websites that introduce your business, explain your services and help customers reach you.</p></article>
+<article class="service reveal"><span class="num">02 / PERSONAL BRAND</span><h3>Portfolio websites</h3><p>Showcase your skills, experience and projects in a polished personal space.</p></article>
+<article class="service reveal"><span class="num">03 / CAMPAIGNS</span><h3>Landing pages</h3><p>Focused pages for products, events and campaigns, designed around a clear next step.</p></article>
+<article class="service reveal"><span class="num">04 / COMMERCE</span><h3>Online stores</h3><p>Product displays and shopping experiences that make browsing simple and clear.</p></article>
+<article class="service reveal"><span class="num">05 / CONTENT</span><h3>Blogs</h3><p>Organised spaces for articles, updates, stories and useful information.</p></article>
+<article class="service reveal"><span class="num">06 / COMMUNITY</span><h3>Social media websites</h3><p>Community-style experiences with profiles, posts and interactive features.</p></article>
+</div></div></section>
+<section id="work"><div class="wrap">
+<div class="title reveal"><div class="kicker">Selected demonstrations</div><h2>Six ideas. Six different experiences.</h2><p>Explore our sample projects, each designed around a different type of website and audience.</p></div>
+<div class="work-grid">
+<article class="project reveal"><div class="project-image"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85" alt="Restaurant table setting"><strong>Lumière Kitchen</strong></div><div class="project-info"><div class="project-top"><span class="tag">Business · Restaurant</span><span class="tag">01</span></div><h3>Lumière Kitchen</h3><p>A restaurant website concept with an elegant menu, brand story, dining experience and sample reservation form.</p><a class="btn primary" href="https://yourwebsite-official.github.io/Lumiere-kitchen/" target="_blank" rel="noopener">View live demo ↗</a></div></article>
+<article class="project reveal"><div class="project-image"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85" alt="Creative workspace with laptop"><strong>Alex Morgan</strong></div><div class="project-info"><div class="project-top"><span class="tag">Personal portfolio</span><span class="tag">02</span></div><h3>Alex Morgan Portfolio</h3><p>A personal portfolio concept presenting skills, selected projects, experience and contact information.</p><a class="btn primary" href="https://yourwebsite-official.github.io/alex-morgan-portfolio/" target="_blank" rel="noopener">View live demo ↗</a></div></article>
+<article class="project reveal"><div class="project-image"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=85" alt="Premium headphones product"><strong>Auralis</strong></div><div class="project-info"><div class="project-top"><span class="tag">Product landing page</span><span class="tag">03</span></div><h3>Auralis Landing Page</h3><p>A premium product presentation with feature highlights, product details and clear calls to action.</p><a class="btn primary" href="https://yourwebsite-official.github.io/auralis-landing-page/" target="_blank" rel="noopener">View live demo ↗</a></div></article>
+<article class="project reveal"><div class="project-image"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85" alt="Online shopping products"></div><div class="project-info"><div class="project-top"><span class="tag">Online store</span><span class="tag">04</span></div><h3>NOVA Supply Store</h3><p>An ecommerce concept with product collections, category filters, a shopping cart and demo checkout flow.</p><a class="btn primary" href="https://yourwebsite-official.github.io/nova-supply-store/" target="_blank" rel="noopener">View live demo ↗</a></div></article>
+<article class="project reveal"><div class="project-image"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=85" alt="Notebook and writing desk"><strong>The Sunday Edit</strong></div><div class="project-info"><div class="project-top"><span class="tag">Editorial blog</span><span class="tag">05</span></div><h3>The Sunday Edit Blog</h3><p>An editorial-style blog with featured stories, article categories, reading views and a newsletter demo.</p><a class="btn primary" href="https://yourwebsite-official.github.io/the-sunday-edit-blog/" target="_blank" rel="noopener">View live demo ↗</a></div></article>
+<article class="project reveal"><div class="project-image"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85" alt="People collaborating around a table"><strong>Circle</strong></div><div class="project-info"><div class="project-top"><span class="tag">Social media</span><span class="tag">06</span></div><h3>Circle Social Media</h3><p>A social platform concept featuring a content feed, posts, likes, comments, following and search.</p><a class="btn primary" href="https://yourwebsite-official.github.io/circle-social-media/" target="_blank" rel="noopener">View live demo ↗</a></div></article>
+</div>
+<p class="demo-note">These are demonstration projects created to showcase design and front-end capabilities. Some features use sample interactions and are not connected to live databases, bookings, subscriptions or payment processing.</p>
+</div></section>
+<section><div class="wrap">
+<div class="title reveal"><div class="kicker">How we work</div><h2>Simple from start to finish.</h2><p>A clear process helps turn an idea into a website without making things complicated.</p></div>
+<div class="process"><div class="step reveal"><b>STEP 01</b><h3>Discover</h3><p>Understand your idea, audience and goals.</p></div><div class="step reveal"><b>STEP 02</b><h3>Design</h3><p>Plan the layout, style and experience.</p></div><div class="step reveal"><b>STEP 03</b><h3>Develop</h3><p>Build and test across different screens.</p></div><div class="step reveal"><b>STEP 04</b><h3>Deliver</h3><p>Prepare the finished website for launch.</p></div></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap reveal"><div class="kicker">Have an idea?</div><h2>Let's build something useful.</h2><p>Tell us what you're planning and what you need your website to do.</p><a class="btn primary" href="mailto:officialyourwebsite@gmail.com?subject=Website%20project%20enquiry">officialyourwebsite@gmail.com</a>
+<a href="https://www.tiktok.com/@yourwebsiteofficial" target="_blank" rel="noopener noreferrer" aria-label="Visit Your Website on TikTok">TikTok: @yourwebsiteofficial</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Your Website. All rights reserved.</span><span>Design. Develop. Deliver.</span></div></footer>
+<script>
+const t=document.getElementById('toggle'),n=document.getElementById('links');
+t.addEventListener('click',()=>{const open=n.classList.toggle('open');t.setAttribute('aria-expanded',String(open));t.textContent=open?'×':'☰'});
+n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');t.setAttribute('aria-expanded','false');t.textContent='☰'}));
+const items=document.querySelectorAll('.reveal');
+if('IntersectionObserver'in window){const ob=new IntersectionObserver((entries,observer)=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});items.forEach(i=>ob.observe(i))}else items.forEach(i=>i.classList.add('show'));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
